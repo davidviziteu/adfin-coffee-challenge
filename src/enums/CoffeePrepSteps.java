@@ -1,0 +1,5 @@
+package enums;
+
+public enum CoffeePrepSteps {
+    GRIND_BEANS, BREW_SHOT, BREW_DOUBLE_SHOT, BREW_ESPRESSO, STEAM_MILK, MIX, ADD_MILK_FOAM, ADD_HOT_WATER
+}
